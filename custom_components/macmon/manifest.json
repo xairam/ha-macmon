@@ -1,0 +1,11 @@
+{
+  "domain": "macmon",
+  "name": "macmon (Apple Silicon Mac)",
+  "codeowners": [],
+  "config_flow": true,
+  "documentation": "https://github.com/vladkens/macmon",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "requirements": [],
+  "version": "1.1.0"
+}

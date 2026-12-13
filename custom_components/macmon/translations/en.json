@@ -1,0 +1,18 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to macmon",
+        "description": "Run `macmon serve` on your Mac first (see the README). Enter the Mac's IP address or hostname.",
+        "data": { "host": "Host", "port": "Port", "name": "Name (optional)" }
+      }
+    },
+    "error": { "cannot_connect": "Could not reach macmon at that address. Is `macmon serve` running and the Mac firewall open?" },
+    "abort": { "already_configured": "This Mac is already configured." }
+  },
+  "options": {
+    "step": {
+      "init": { "title": "macmon options", "data": { "scan_interval": "Update interval (seconds)" } }
+    }
+  }
+}
