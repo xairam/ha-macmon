@@ -1,0 +1,37 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Mit macmon verbinden",
+        "description": "Starte zuerst `macmon serve` auf dem Mac (siehe README). Gib die IP-Adresse oder den Hostnamen des Macs ein.",
+        "data": { "host": "Host", "port": "Port", "name": "Name (optional)" }
+      },
+      "reconfigure": {
+        "title": "Adresse des Macs ändern",
+        "description": "Gib die neue IP-Adresse oder den Hostnamen des Macs ein. macmon muss dort erreichbar sein.",
+        "data": { "host": "Host", "port": "Port" }
+      }
+    },
+    "error": {
+      "cannot_connect": "macmon ist unter dieser Adresse nicht erreichbar. Läuft `macmon serve` und lässt die Mac-Firewall die Verbindung zu?",
+      "already_configured": "Ein anderer macmon-Eintrag nutzt diese Adresse bereits."
+    },
+    "abort": {
+      "already_configured": "Dieser Mac ist bereits eingerichtet.",
+      "reconfigure_successful": "Die Adresse des Macs wurde geändert."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "macmon-Einstellungen",
+        "description": "Ändere die Adresse des Macs oder wie oft Home Assistant ihn abfragt.",
+        "data": { "host": "Host", "port": "Port", "scan_interval": "Abfrageintervall (Sekunden)" }
+      }
+    },
+    "error": {
+      "cannot_connect": "macmon ist unter dieser Adresse nicht erreichbar. Läuft `macmon serve` und lässt die Mac-Firewall die Verbindung zu?",
+      "already_configured": "Ein anderer macmon-Eintrag nutzt diese Adresse bereits."
+    }
+  }
+}

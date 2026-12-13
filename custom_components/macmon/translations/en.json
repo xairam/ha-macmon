@@ -4,15 +4,45 @@
       "user": {
         "title": "Connect to macmon",
         "description": "Run `macmon serve` on your Mac first (see the README). Enter the Mac's IP address or hostname.",
-        "data": { "host": "Host", "port": "Port", "name": "Name (optional)" }
+        "data": {
+          "host": "Host",
+          "port": "Port",
+          "name": "Name (optional)"
+        }
+      },
+      "reconfigure": {
+        "title": "Change the Mac's address",
+        "description": "Enter the Mac's new IP address or hostname. macmon must be reachable there.",
+        "data": {
+          "host": "Host",
+          "port": "Port"
+        }
       }
     },
-    "error": { "cannot_connect": "Could not reach macmon at that address. Is `macmon serve` running and the Mac firewall open?" },
-    "abort": { "already_configured": "This Mac is already configured." }
+    "error": {
+      "cannot_connect": "Could not reach macmon at that address. Is `macmon serve` running and the Mac firewall open?",
+      "already_configured": "Another macmon entry already uses this address."
+    },
+    "abort": {
+      "already_configured": "This Mac is already configured.",
+      "reconfigure_successful": "The Mac's address was updated."
+    }
   },
   "options": {
     "step": {
-      "init": { "title": "macmon options", "data": { "scan_interval": "Update interval (seconds)" } }
+      "init": {
+        "title": "macmon settings",
+        "description": "Change the Mac's address or how often Home Assistant reads it.",
+        "data": {
+          "host": "Host",
+          "port": "Port",
+          "scan_interval": "Update interval (seconds)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not reach macmon at that address. Is `macmon serve` running and the Mac firewall open?",
+      "already_configured": "Another macmon entry already uses this address."
     }
   }
 }

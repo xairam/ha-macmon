@@ -49,7 +49,9 @@ and restart HA. Update later with `cd /config/ha-macmon && git pull`, then resta
 (Samba / File editor / SSH add-on), restart HA.
 
 Then: Settings → Devices & services → Add integration → **macmon**, enter the Mac's IP and port.
-The update interval (default 10 s) is under the integration's *Configure* button.
+To change the Mac's IP address, port or the update interval (default 10 s), open the
+integration and click *Configure* (Konfigurieren). The new address is checked before it is saved.
+The ⋮ menu → *Reconfigure* changes the address too.
 Add more Macs by adding the integration again.
 
 ### Energy (kWh)
