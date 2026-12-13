@@ -33,7 +33,16 @@ Security: the port has no authentication. Keep it on your home LAN.
 
 ## 2. Home Assistant setup
 
-**HACS:** put this folder in a GitHub repo, then HACS → ⋮ → Custom repositories → add it as an
+**From Gitea (git):** in the Terminal & SSH add-on run
+
+```sh
+cd /config && git clone https://git.rodenstein.eu/Phorian/ha-macmon.git
+ln -s /config/ha-macmon/custom_components/macmon /config/custom_components/macmon
+```
+
+and restart HA. Update later with `cd /config/ha-macmon && git pull`, then restart HA.
+
+**HACS** (GitHub only): put this folder in a GitHub repo, then HACS → ⋮ → Custom repositories → add it as an
 *Integration*, install "macmon", restart HA.
 
 **Manual:** copy `custom_components/macmon` into `/config/custom_components/` on your HA box
