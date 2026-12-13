@@ -71,7 +71,8 @@ are created disabled; enable them on the device page if you want them.
 `/config/custom_components/`, then restart Home Assistant (Settings → System → ⋮ → Restart).
 Your settings, entities and history stay.
 
-**HACS:** raise `version` in `manifest.json`, push to GitHub (ideally with a GitHub release
-named like `v1.1.0`). HACS shows the update; install it and restart HA.
+**HACS:** raise `version` in `manifest.json` and push a matching tag (`v1.2.1`). On GitHub the
+release workflow turns the tag into a release, so HACS shows the version number. Install the
+update in HACS and restart HA.
 
 The Mac side doesn't need updating for this; update macmon itself with `brew upgrade macmon`.
